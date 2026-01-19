@@ -7,7 +7,7 @@ TDA Studio, Tda_45 tarafından geliştirilen, Türkçe sözdizimine sahip, güç
 ## 👤 YAPIMCI BİLGİLERİ
 * **Geliştirici:** Tda_45
 * **Sürüm:** V1.0 (Final)
-* **İletişim & Destek:** tdacompanytr@gmail.com
+* **İletişim & Destek:** tdacompanytr@gmail.com (Developer Tda_45)
 * **Çıkış Tarihi:** 2026
 
 ---
@@ -55,5 +55,6 @@ TDA Studio, Tda_45 tarafından geliştirilen, Türkçe sözdizimine sahip, güç
 * **Tema:** Göz yormayan karanlık mod (Dark Mode).
 
 ---
+
 
 © 2026 Tda Company. Tüm Hakları Saklıdır.
